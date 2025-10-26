@@ -36,7 +36,7 @@ const chat = async (thread: Thread, assistant: Assistant): Promise<void> => {
       const result = await performRun(run, client, thread);
 
       if (result?.type === "text") {
-        console.log("\nAssistant: ", result.text.value);
+        console.log("\nScanAI: ", result.text.value);
       }
     } catch (error) {
       console.error(
